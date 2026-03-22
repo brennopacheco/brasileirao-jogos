@@ -15,8 +15,8 @@
     "cidade": "Belo Horizonte",
     "uf": "MG",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -35,7 +35,7 @@
     "cidade": "Porto Alegre",
     "uf": "RS",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -54,7 +54,7 @@
     "cidade": "Curitiba",
     "uf": "PR",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -73,7 +73,7 @@
     "cidade": "Salvador",
     "uf": "BA",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -92,9 +92,9 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "Globo",
-      "Amazon",
-      "GE TV"
+      "Record",
+      "Cazé TV",
+      "Premiere"
     ]
   },
   {
@@ -113,7 +113,7 @@
     "cidade": "Santos",
     "uf": "SP",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -132,7 +132,7 @@
     "cidade": "Chapecó",
     "uf": "SC",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -151,8 +151,9 @@
     "cidade": "São Paulo",
     "uf": "SP",
     "transmissao": [
-      "Cazé TV",
-      "GE TV"
+      "Globo",
+      "GE TV",
+      "Premiere"
     ]
   },
   {
@@ -171,9 +172,9 @@
     "cidade": "Mirassol",
     "uf": "SP",
     "transmissao": [
-      "Record",
-      "Cazé TV",
-      "GE TV"
+      "SporTV",
+      "GE TV",
+      "Premiere"
     ]
   },
   {
@@ -192,7 +193,7 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "SporTV"
+      "Amazon"
     ]
   },
   {
@@ -211,7 +212,7 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -230,7 +231,7 @@
     "cidade": "Bragança Paulista",
     "uf": "SP",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -249,7 +250,7 @@
     "cidade": "Santos",
     "uf": "SP",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -268,7 +269,7 @@
     "cidade": "Belém",
     "uf": "PA",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -287,8 +288,9 @@
     "cidade": "Barueri",
     "uf": "SP",
     "transmissao": [
-      "Cazé TV",
-      "GE TV"
+      "Globo",
+      "GE TV",
+      "Premiere"
     ]
   },
   {
@@ -307,7 +309,8 @@
     "cidade": "Porto Alegre",
     "uf": "RS",
     "transmissao": [
-      "GE TV"
+      "Globo",
+      "Premiere"
     ]
   },
   {
@@ -326,8 +329,8 @@
     "cidade": "Salvador",
     "uf": "BA",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -346,7 +349,7 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "SporTV"
+      "Amazon"
     ]
   },
   {
@@ -365,8 +368,8 @@
     "cidade": "Belo Horizonte",
     "uf": "MG",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -385,9 +388,9 @@
     "cidade": "Curitiba",
     "uf": "PR",
     "transmissao": [
-      "Globo",
-      "Amazon",
-      "GE TV"
+      "Record",
+      "Cazé TV",
+      "Premiere"
     ]
   },
   {
@@ -406,8 +409,8 @@
     "cidade": "Salvador",
     "uf": "BA",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -426,8 +429,8 @@
     "cidade": "Mirassol",
     "uf": "SP",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -446,7 +449,7 @@
     "cidade": "Chapecó",
     "uf": "SC",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -465,7 +468,7 @@
     "cidade": "Belo Horizonte",
     "uf": "MG",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -484,7 +487,8 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "GE TV"
+      "Globo",
+      "Premiere"
     ]
   },
   {
@@ -503,8 +507,9 @@
     "cidade": "São Paulo",
     "uf": "SP",
     "transmissao": [
-      "Cazé TV",
-      "GE TV"
+      "Globo",
+      "GE TV",
+      "Premiere"
     ]
   },
   {
@@ -523,7 +528,7 @@
     "cidade": "Curitiba",
     "uf": "PR",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -542,9 +547,9 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "Globo",
-      "Amazon",
-      "GE TV"
+      "Record",
+      "Cazé TV",
+      "Premiere"
     ]
   },
   {
@@ -563,7 +568,7 @@
     "cidade": "São Paulo",
     "uf": "SP",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -582,7 +587,7 @@
     "cidade": "Porto Alegre",
     "uf": "RS",
     "transmissao": [
-      "SporTV"
+      "Amazon"
     ]
   },
   {
@@ -601,7 +606,7 @@
     "cidade": "Bragança Paulista",
     "uf": "SP",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -620,7 +625,7 @@
     "cidade": "Belém",
     "uf": "PA",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -639,7 +644,7 @@
     "cidade": "Belo Horizonte",
     "uf": "MG",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -658,7 +663,8 @@
     "cidade": "Porto Alegre",
     "uf": "RS",
     "transmissao": [
-      "GE TV"
+      "Globo",
+      "Premiere"
     ]
   },
   {
@@ -677,8 +683,9 @@
     "cidade": "Barueri",
     "uf": "SP",
     "transmissao": [
-      "Cazé TV",
-      "GE TV"
+      "Globo",
+      "GE TV",
+      "Premiere"
     ]
   },
   {
@@ -697,7 +704,7 @@
     "cidade": "Curitiba",
     "uf": "PR",
     "transmissao": [
-      "SporTV"
+      "Amazon"
     ]
   },
   {
@@ -716,8 +723,8 @@
     "cidade": "Santos",
     "uf": "SP",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -736,7 +743,7 @@
     "cidade": "Salvador",
     "uf": "BA",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -755,9 +762,9 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "Globo",
-      "Amazon",
-      "GE TV"
+      "Record",
+      "Cazé TV",
+      "Premiere"
     ]
   },
   {
@@ -776,7 +783,7 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -795,7 +802,7 @@
     "cidade": "Mirassol",
     "uf": "SP",
     "transmissao": [
-      "SporTV"
+      "Amazon"
     ]
   },
   {
@@ -814,8 +821,8 @@
     "cidade": "Belo Horizonte",
     "uf": "MG",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -834,7 +841,7 @@
     "cidade": "Salvador",
     "uf": "BA",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -853,8 +860,9 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "Cazé TV",
-      "GE TV"
+      "Globo",
+      "GE TV",
+      "Premiere"
     ]
   },
   {
@@ -873,7 +881,8 @@
     "cidade": "São Paulo",
     "uf": "SP",
     "transmissao": [
-      "GE TV"
+      "Globo",
+      "Premiere"
     ]
   },
   {
@@ -892,7 +901,7 @@
     "cidade": "Belém",
     "uf": "PA",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -911,9 +920,9 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "Globo",
-      "Amazon",
-      "GE TV"
+      "Record",
+      "Cazé TV",
+      "Premiere"
     ]
   },
   {
@@ -932,7 +941,7 @@
     "cidade": "São Paulo",
     "uf": "SP",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -951,7 +960,7 @@
     "cidade": "Porto Alegre",
     "uf": "RS",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -970,7 +979,7 @@
     "cidade": "Curitiba",
     "uf": "PR",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -989,8 +998,8 @@
     "cidade": "Salvador",
     "uf": "BA",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -1009,7 +1018,7 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "SporTV"
+      "Amazon"
     ]
   },
   {
@@ -1028,7 +1037,8 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "GE TV"
+      "Globo",
+      "Premiere"
     ]
   },
   {
@@ -1047,8 +1057,9 @@
     "cidade": "Santos",
     "uf": "SP",
     "transmissao": [
-      "Cazé TV",
-      "GE TV"
+      "Globo",
+      "GE TV",
+      "Premiere"
     ]
   },
   {
@@ -1067,7 +1078,8 @@
     "cidade": "Porto Alegre",
     "uf": "RS",
     "transmissao": [
-      "GE TV"
+      "Globo",
+      "Premiere"
     ]
   },
   {
@@ -1086,8 +1098,8 @@
     "cidade": "São Paulo",
     "uf": "SP",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -1106,7 +1118,7 @@
     "cidade": "Curitiba",
     "uf": "PR",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1125,7 +1137,7 @@
     "cidade": "Bragança Paulista",
     "uf": "SP",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1144,9 +1156,9 @@
     "cidade": "Belo Horizonte",
     "uf": "MG",
     "transmissao": [
-      "Globo",
-      "Amazon",
-      "GE TV"
+      "Record",
+      "Cazé TV",
+      "Premiere"
     ]
   },
   {
@@ -1165,8 +1177,8 @@
     "cidade": "Chapecó",
     "uf": "SC",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -1185,7 +1197,7 @@
     "cidade": "Salvador",
     "uf": "BA",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1204,8 +1216,8 @@
     "cidade": "São Paulo",
     "uf": "SP",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -1224,9 +1236,9 @@
     "cidade": "Curitiba",
     "uf": "PR",
     "transmissao": [
-      "Globo",
-      "Amazon",
-      "GE TV"
+      "Record",
+      "Cazé TV",
+      "Premiere"
     ]
   },
   {
@@ -1245,7 +1257,7 @@
     "cidade": "Belo Horizonte",
     "uf": "MG",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1264,7 +1276,7 @@
     "cidade": "Mirassol",
     "uf": "SP",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1283,8 +1295,9 @@
     "cidade": "Santos",
     "uf": "SP",
     "transmissao": [
-      "Cazé TV",
-      "GE TV"
+      "Globo",
+      "GE TV",
+      "Premiere"
     ]
   },
   {
@@ -1303,7 +1316,8 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "GE TV"
+      "Globo",
+      "Premiere"
     ]
   },
   {
@@ -1322,8 +1336,8 @@
     "cidade": "Porto Alegre",
     "uf": "RS",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -1342,7 +1356,7 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1361,7 +1375,7 @@
     "cidade": "Chapecó",
     "uf": "SC",
     "transmissao": [
-      "SporTV"
+      "Amazon"
     ]
   },
   {
@@ -1380,7 +1394,7 @@
     "cidade": "Bragança Paulista",
     "uf": "SP",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1399,7 +1413,7 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "SporTV"
+      "Amazon"
     ]
   },
   {
@@ -1418,8 +1432,8 @@
     "cidade": "São Paulo",
     "uf": "SP",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -1438,7 +1452,8 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "GE TV"
+      "Globo",
+      "Premiere"
     ]
   },
   {
@@ -1457,7 +1472,8 @@
     "cidade": "Belo Horizonte",
     "uf": "MG",
     "transmissao": [
-      "GE TV"
+      "Globo",
+      "Premiere"
     ]
   },
   {
@@ -1476,7 +1492,8 @@
     "cidade": "Curitiba",
     "uf": "PR",
     "transmissao": [
-      "GE TV"
+      "Globo",
+      "Premiere"
     ]
   },
   {
@@ -1495,8 +1512,8 @@
     "cidade": "Belém",
     "uf": "PA",
     "transmissao": [
-      "Cazé TV",
-      "GE TV"
+      "GE TV",
+      "Premiere"
     ]
   },
   {
@@ -1515,7 +1532,7 @@
     "cidade": "Porto Alegre",
     "uf": "RS",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1534,7 +1551,7 @@
     "cidade": "Salvador",
     "uf": "BA",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1553,9 +1570,9 @@
     "cidade": "São Paulo",
     "uf": "SP",
     "transmissao": [
-      "Globo",
-      "Amazon",
-      "GE TV"
+      "Record",
+      "Cazé TV",
+      "Premiere"
     ]
   },
   {
@@ -1574,7 +1591,7 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1593,9 +1610,9 @@
     "cidade": "Porto Alegre",
     "uf": "RS",
     "transmissao": [
-      "Globo",
-      "Amazon",
-      "GE TV"
+      "Record",
+      "Cazé TV",
+      "Premiere"
     ]
   },
   {
@@ -1614,7 +1631,7 @@
     "cidade": "Belo Horizonte",
     "uf": "MG",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1633,7 +1650,7 @@
     "cidade": "Salvador",
     "uf": "BA",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1652,8 +1669,8 @@
     "cidade": "Curitiba",
     "uf": "PR",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -1672,7 +1689,7 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "SporTV"
+      "Amazon"
     ]
   },
   {
@@ -1691,8 +1708,8 @@
     "cidade": "Santos",
     "uf": "SP",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -1711,7 +1728,7 @@
     "cidade": "Chapecó",
     "uf": "SC",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1730,8 +1747,9 @@
     "cidade": "Barueri",
     "uf": "SP",
     "transmissao": [
-      "Cazé TV",
-      "GE TV"
+      "Globo",
+      "GE TV",
+      "Premiere"
     ]
   },
   {
@@ -1750,7 +1768,8 @@
     "cidade": "Bragança Paulista",
     "uf": "SP",
     "transmissao": [
-      "GE TV"
+      "Globo",
+      "Premiere"
     ]
   },
   {
@@ -1769,7 +1788,7 @@
     "cidade": "São Paulo",
     "uf": "SP",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1788,9 +1807,9 @@
     "cidade": "Curitiba",
     "uf": "PR",
     "transmissao": [
-      "Globo",
-      "Amazon",
-      "GE TV"
+      "Record",
+      "Cazé TV",
+      "Premiere"
     ]
   },
   {
@@ -1809,8 +1828,8 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "Record",
-      "GE TV"
+      "SporTV",
+      "Premiere"
     ]
   },
   {
@@ -1829,7 +1848,7 @@
     "cidade": "Chapecó",
     "uf": "SC",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1848,8 +1867,9 @@
     "cidade": "Rio de Janeiro",
     "uf": "RJ",
     "transmissao": [
-      "Cazé TV",
-      "GE TV"
+      "Globo",
+      "GE TV",
+      "Premiere"
     ]
   },
   {
@@ -1868,7 +1888,8 @@
     "cidade": "Belo Horizonte",
     "uf": "MG",
     "transmissao": [
-      "GE TV"
+      "Globo",
+      "Premiere"
     ]
   },
   {
@@ -1887,7 +1908,7 @@
     "cidade": "São Paulo",
     "uf": "SP",
     "transmissao": [
-      "SporTV"
+      "Amazon"
     ]
   },
   {
@@ -1906,7 +1927,7 @@
     "cidade": "Salvador",
     "uf": "BA",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1925,7 +1946,7 @@
     "cidade": "Mirassol",
     "uf": "SP",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
@@ -1944,7 +1965,7 @@
     "cidade": "Porto Alegre",
     "uf": "RS",
     "transmissao": [
-      "GE TV"
+      "Premiere"
     ]
   },
   {
