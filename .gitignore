@@ -1,0 +1,10 @@
+# PDFs baixados
+data/pdfs/
+
+# Ambiente virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
