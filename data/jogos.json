@@ -2141,7 +2141,7 @@
   {
     "ref": "111",
     "rodada": 12,
-    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg) 18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
+    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Flamengo",
@@ -2158,7 +2158,7 @@
   {
     "ref": "112",
     "rodada": 12,
-    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg) 18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
+    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Vasco da Gama",
@@ -2175,7 +2175,7 @@
   {
     "ref": "113",
     "rodada": 12,
-    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg) 18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
+    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Santos",
@@ -2192,7 +2192,7 @@
   {
     "ref": "114",
     "rodada": 12,
-    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg) 18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
+    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Palmeiras",
@@ -2209,7 +2209,7 @@
   {
     "ref": "115",
     "rodada": 12,
-    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg) 18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
+    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Red Bull Bragantino",
@@ -2226,7 +2226,7 @@
   {
     "ref": "116",
     "rodada": 12,
-    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg) 18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
+    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Cruzeiro",
@@ -2243,7 +2243,7 @@
   {
     "ref": "117",
     "rodada": 12,
-    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg) 18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
+    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Internacional",
@@ -2260,7 +2260,7 @@
   {
     "ref": "118",
     "rodada": 12,
-    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg) 18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
+    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Coritiba",
@@ -2277,7 +2277,7 @@
   {
     "ref": "119",
     "rodada": 12,
-    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg) 18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
+    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Vitória",
@@ -2294,7 +2294,7 @@
   {
     "ref": "120",
     "rodada": 12,
-    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg) 18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
+    "data": "18/04 (sáb), 19/04 (dom) ou 20/04 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Chapecoense",
@@ -2821,7 +2821,7 @@
   {
     "ref": "151",
     "rodada": 16,
-    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg) 16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
+    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Fluminense",
@@ -2838,7 +2838,7 @@
   {
     "ref": "152",
     "rodada": 16,
-    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg) 16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
+    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Botafogo",
@@ -2855,7 +2855,7 @@
   {
     "ref": "153",
     "rodada": 16,
-    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg) 16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
+    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Santos",
@@ -2872,7 +2872,7 @@
   {
     "ref": "154",
     "rodada": 16,
-    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg) 16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
+    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Palmeiras",
@@ -2889,7 +2889,7 @@
   {
     "ref": "155",
     "rodada": 16,
-    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg) 16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
+    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Red Bull Bragantino",
@@ -2906,7 +2906,7 @@
   {
     "ref": "156",
     "rodada": 16,
-    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg) 16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
+    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Atlético",
@@ -2923,7 +2923,7 @@
   {
     "ref": "157",
     "rodada": 16,
-    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg) 16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
+    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Internacional",
@@ -2940,7 +2940,7 @@
   {
     "ref": "158",
     "rodada": 16,
-    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg) 16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
+    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Athletico",
@@ -2957,7 +2957,7 @@
   {
     "ref": "159",
     "rodada": 16,
-    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg) 16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
+    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Bahia",
@@ -2974,7 +2974,7 @@
   {
     "ref": "160",
     "rodada": 16,
-    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg) 16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
+    "data": "16/05 (sáb), 17/05 (dom) ou 18/05 (seg)",
     "dia_semana": null,
     "hora": null,
     "mandante": "Chapecoense",

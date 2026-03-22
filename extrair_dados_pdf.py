@@ -75,7 +75,19 @@ def parse_data_dia(val: str) -> tuple[str | None, str | None]:
     if not linhas:
         return None, None
 
-    normalizado = " ".join(linhas)
+    # Remove linhas duplicadas consecutivas (célula mesclada repetida pelo pdfplumber)
+    linhas_unicas = [linhas[0]]
+    for l in linhas[1:]:
+        if l != linhas_unicas[-1]:
+            linhas_unicas.append(l)
+
+    # Detecta bloco inteiro repetido (ex: 4 linhas de data alt. + as mesmas 4 linhas)
+    n = len(linhas_unicas)
+    if n >= 2 and n % 2 == 0:
+        if linhas_unicas[: n // 2] == linhas_unicas[n // 2 :]:
+            linhas_unicas = linhas_unicas[: n // 2]
+
+    normalizado = " ".join(linhas_unicas)
 
     if "a definir" in normalizado.lower():
         return None, None
