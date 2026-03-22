@@ -143,7 +143,7 @@ def parse_transmissao(row: list) -> list[str]:
     """Extrai lista de canais de transmissão das colunas 9 a 15."""
     canais = []
     for i, nome in enumerate(CANAIS):
-        idx = 9 + i
+        idx = 8 + i
         val = celula(row[idx]) if idx < len(row) else ""
         if val:
             canais.append(nome)
